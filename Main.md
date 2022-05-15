@@ -1,4 +1,4 @@
-#SCInformationCollection
+# SCInformationCollection
 Find old (vintage) Information about St\*rcr\*ft file format and mirror them here before they fade away!
 
 ## whyask37SCmirrror
