@@ -7,3 +7,5 @@ This page collects alternative implementations that aims to create a free St*rcr
 * [PyMS](https://githubmemory.com/repo/poiuyqwert/PyMS) - PyMS is a cross platform BroodWar modding suite written using Python. PyMS contains 15 programs to edit most of the file types you will encounter while modding.
 * [PyMS-Veeq](https://gitlab.com/Veeq7/PyMS-Veeq/-/tree/master) - Modified version of PyMS. This one has a good parser to learn the data format.
 * [WhyAsk37 Blog](https://github.com/andreas-volz/whyask37SCmirror) - Mirror Server which contains many SC information
+
+* https://liquipedia.net/starcraft/List_of_Unit_and_Building_Sizes
