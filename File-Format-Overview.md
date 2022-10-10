@@ -27,3 +27,4 @@ Intention is to link available information for file format details.
 * https://www.dbml.org/home/
 * https://dbdiagram.io/home
 * https://dbdocs.io/
+* [Staredit - something about Remastered Format](http://www.staredit.net/topic/17217/0/)
