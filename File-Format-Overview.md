@@ -19,6 +19,7 @@ Intention is to link available information for file format details.
 * [Starcraft Editing Bible](http://web.archive.org/web/20060619041013/http://campaigncreations.org/starcraft/bible/)
 * [Starcraft Editing Bible - Forum](https://www.campaigncreations.org/forum/viewtopic.php?t=1184)
 * https://github.com/toshok/scsharp/wiki/FileSpecs
+* iscript.bin - http://campaigncreations.org/starcraft/stardraft/iscript_spec.shtml
 
 ## Remastered specific information
 * [Staredit - something about Remastered Format](http://www.staredit.net/topic/17217/0/)
