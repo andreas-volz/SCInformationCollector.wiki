@@ -22,6 +22,7 @@ Intention is to link available information for file format details.
 * iscript.bin -
   * http://web.archive.org/web/20060619041701/http://campaigncreations.org/starcraft/stardraft/iscript_spec.shtml
   * http://web.archive.org/web/20051203114428/http://www.campaigncreations.org/starcraft/bible/chap4_anime.shtml
+  * https://documentation.help/Ice-XP/documentation.pdf
 
 ## Remastered specific information
 * [Staredit - something about Remastered Format](http://www.staredit.net/topic/17217/0/)
