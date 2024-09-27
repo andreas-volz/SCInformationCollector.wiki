@@ -18,3 +18,8 @@ Converting GRP: https://m.cafe.daum.net/rpgguild/KCa/186
 Don't know what this is, but contains lot of parameter information:
 
 http://farty1billion.dyndns.org/euddb/?pg=ref&a=onepage
+
+## The Starcraft Editing Bible
+Contains gold information about the format (sepcial very rarely iscript.bin format details)
+
+https://files.campaigncreations.org/misc/tutorials/starcraft/bible/contents.shtml
