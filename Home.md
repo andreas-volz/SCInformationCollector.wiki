@@ -23,3 +23,8 @@ http://farty1billion.dyndns.org/euddb/?pg=ref&a=onepage
 Contains gold information about the format (sepcial very rarely iscript.bin format details)
 
 https://files.campaigncreations.org/misc/tutorials/starcraft/bible/contents.shtml
+
+## Starcraft AI (many formats)
+https://www.starcraftai.com/wiki/Main_Page
+
+e.g. https://www.starcraftai.com/wiki/CHK_Format
