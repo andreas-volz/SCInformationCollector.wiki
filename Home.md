@@ -27,9 +27,5 @@ https://files.campaigncreations.org/misc/tutorials/starcraft/bible/contents.shtm
 ## Starcraft AI (many formats)
 https://www.starcraftai.com/wiki/Main_Page
 
-## Chk Format
-* http://www.staredit.net/wiki/index.php/Scenario.chk
-* https://www.starcraftai.com/wiki/CHK_Format
-
 ## BWAPI
 * https://bwapi.github.io/
