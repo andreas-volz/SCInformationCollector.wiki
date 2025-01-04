@@ -25,6 +25,7 @@ Intention is to link available information for file format details.
   * https://documentation.help/Ice-XP/documentation.pdf
 - lo* overlay -> https://sfsrealm.hopto.org/lospecs.html
 - AI bin -> https://sfsrealm.hopto.org/aispecs.html
+- bin dialog reference -> http://www.staredit.net/wiki/index.php?title=Bin_Dialog_Reference
 
 ## Remastered specific information
 * [Staredit - something about Remastered Format](http://www.staredit.net/topic/17217/0/)
