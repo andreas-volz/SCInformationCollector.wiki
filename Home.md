@@ -17,7 +17,7 @@ Converting GRP: https://m.cafe.daum.net/rpgguild/KCa/186
 ## EUDB
 Don't know what this is, but contains lot of parameter information:
 
-http://farty1billion.dyndns.org/euddb/?pg=ref&a=onepage
+https://armoha.github.io/eud-book/
 
 ## The Starcraft Editing Bible
 Contains gold information about the format (sepcial very rarely iscript.bin format details)
