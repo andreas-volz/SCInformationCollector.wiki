@@ -1,0 +1,1 @@
+https://staredit-network.fandom.com/wiki/Format_comparison:_StarCraft_classic_vs._Remastered
